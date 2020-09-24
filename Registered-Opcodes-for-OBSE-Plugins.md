@@ -1,7 +1,7 @@
 In this apge will be listed the various opcodes for OBSE Plugins that register commands.
 
 If Someone want to request an opcode range open a github issue or send a message on Discord xOBSE server.
-
+EDIT : TO COMPLETE
 
 
 | Author     | Plugin Name                    | Opcode Ranges                             |
