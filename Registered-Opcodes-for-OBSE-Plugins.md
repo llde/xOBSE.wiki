@@ -18,5 +18,6 @@ EDIT : TO COMPLETE
 | Troy1010      | Complete Control (unpublished) | 0x28B0-0x28CF                             |
 | Tiawar        | Console Commands               | 0x2880-0x288F                             |
 | masterfreek64 | OblivionOnline                 | 0x22D0-0x22FF                             |
-| elys/haama    | Pluggy                         | 0x2330-0x234F/0x2378-0x2397/0x23BO-0x23FF |
+| elys/haama    | Pluggy                         | 0x2330-0x234F/0x2378-0x2397/0x23B0-0x23FF |
+| zinx          | Refstuff                       | 0x2350-0x236F                             |
 | TheJ          | Oblivion EAX                   | 0x22B0-0x22CF/0x2400-0x243F               |
