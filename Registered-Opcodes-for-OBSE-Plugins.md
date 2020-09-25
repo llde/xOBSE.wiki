@@ -2,7 +2,7 @@ In this apge will be listed the various opcodes for OBSE Plugins that register c
 
 If Someone want to request an opcode range open a github issue or send a message on Discord xOBSE server.
 EDIT : TO COMPLETE
-| Autho         | Plugin Name                    | Opcode Ranges                                                                                     |
+| Author        | Plugin Name                    | Opcode Ranges                                                                                     |
 |---------------|--------------------------------|---------------------------------------------------------------------------------------------------|
 | Tiawar        | EngineBugFixes                 | 0x2860-0x286F                                                                                     |
 | Entim         | ALGOHOL                        | 0x2310-0x232F                                                                                     |
@@ -24,7 +24,7 @@ EDIT : TO COMPLETE
 | kldkld1       | Goblin Mini Games              | 0x2850-0x285F                                                                                     |
 | kyoma         | Menuque                        | 0x25D0-0x25EF/0x26B0-0x26CF/0x27B0-0x27DF                                                         |
 | DragoonWraith | NifSE                          | 0x24F0-0x24FF/0x2510-0x252F/0x25C0-0x25CF/0x2660-0x267F/0x26D0-0x26FF                             |
-| DragonWraith  | ARES                           | 0x2530-0x258F                                                                                     |
+| DragonWraith  | ARES                           | 0x2530-0x258F (Reserved but never used) / 0x5000-0x5076 (unreserved but used)                     |
 | scanti        | SoundCommands                  | 0x2398-0x23AF                                                                                     |
 | scanti        | Memory Dumper                  | 0x2590-0x259F                                                                                     |
 | JRoush        | Oblivion MAgic Extender        | 0x2600-0x265F                                                                                     |
