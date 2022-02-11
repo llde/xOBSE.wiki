@@ -43,5 +43,5 @@ EDIT : TO COMPLETE
 | PerfectionCat | PEM_ChangeMOD                                  | 0x2780-0x278F                                                                                     |
 | chessmaster42 | OblivionReborn                                 | 0x2710-0x271A (Conflicting range with Runtime Debugger) / 0x2490-0x24AF (Actually reserved range) |
 | Alenet        | CameraCommands                                 | 0x2800-0x281F (reserved range) / 0x23AA-0x23B3 (Actually used range, overlap with SoudCommand but no actual conflict)                                                                  |
-| Alenet        | Oblivion Reloaded                              | 0x3000-0x300F (Unregistered)                   |                                                   | lostcause     | Obrandomizer                                   | 0x2500-0x2508 (unpublished)                    
-|
+| Alenet        | Oblivion Reloaded                              | 0x3000-0x300F (Unregistered)                   |     
+| lostcause     | Obrandomizer                                   | 0x2500-0x2508 (unpublished)                    
