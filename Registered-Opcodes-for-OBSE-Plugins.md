@@ -45,4 +45,5 @@ EDIT : TO COMPLETE
 | Alenet        | CameraCommands                                 | 0x2800-0x281F (reserved range) / 0x23AA-0x23B3 (Actually used range, overlap with SoudCommand but no actual conflict)                                                                  |
 | Alenet        | Oblivion Reloaded                              | 0x3000-0x300F (Unregistered)                   |     
 | lostcause     | Obrandomizer                                   | 0x2500-0x2508                                  |
+| Behrtron      | OnBlivion                                      | 0x28F0-0x28FA                                  |
 | Troy1010      | LogLevels                                      | 0x2A00-0x2A24                                  |
