@@ -47,4 +47,4 @@ EDIT : TO COMPLETE
 | lostcause     | Obrandomizer                                   | 0x2500-0x2508                                  |
 | Behrtron      | OnBlivion                                      | 0x28F0-0x28FA                                  |
 | Troy1010      | LogLevels                                      | 0x2A00-0x2A24                                  |
-| GOOGLEPOX     | <unnamed>                                      | 0x2760-0x276F                                  |
+| GOOGLEPOX     | [OBSE Keywords](https://www.nexusmods.com/oblivion/mods/55900)[OBSE Keywords](https://www.nexusmods.com/oblivion/mods/55900)                                     | 0x2760-0x276F                                  |
